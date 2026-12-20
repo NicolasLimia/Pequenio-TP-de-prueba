@@ -7,6 +7,8 @@ Este es un TP simple creado por mi para afianzar conceptos básicos de Python. C
 
 # TP: "Calculadora con memoria"
 
+![](icono.png)
+
 La idea de este TP es la de desarrollar un programa que simule el uso de una calculadora manejandose exclusivamente mediante entradas (inputs) del usuario. Como queremos que esta pueda ser usada por distintas personas en simultaneo. decidimos que la mejor opción seria mediante un sistema de usuarios que nos permite guardar el historial de las operaciones realizadas por cada uno.
 
 ## Tu tarea:
