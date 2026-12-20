@@ -34,23 +34,15 @@ Implementar un programa con interfaz que permita a un usuario:
 
 Cuando se inicial el programa, se debe de mostrar un menú con las diferentes opciones que el usuario puede realizar:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
-
+<img width="445" height="172" alt="image" src="https://github.com/user-attachments/assets/0e6a5a04-d6da-4efd-ba3f-296d83e67529" />
 
 El programa solamente debe finalizar si se selecciona la opcion `Salir` del menú principal, no debe finalizar de ninguna otra forma (incluyendo crasheos):
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 5 <br> <span style="color: green">Finalizando...</span> |
-
+<img width="437" height="174" alt="image" src="https://github.com/user-attachments/assets/9ab76d59-8e57-451e-a2f0-ce4ebe05b2ae" />
 
 Si se elige una opción invalida (no numero o fuera de rango), se debe de mostrar `MSG_ERROR_ENTRADA` y volver a mostrar las opciciones:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 9 <br> <span style="color: red">Selección invalida</span> <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span>|
+<img width="451" height="327" alt="image" src="https://github.com/user-attachments/assets/b7f8dac0-adcf-4a5d-a295-a580b968bd9a" />
 
 ---
 
@@ -58,9 +50,7 @@ Si se elige una opción invalida (no numero o fuera de rango), se debe de mostra
 
 Si el usuario ingresa como entrada `CAR_RETROCESO`, el programa debera regresar el menú sin importar en que submenu se encuentre:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 2 <br> <span style="color: yellow">Ingrese el nombre del usuario: </span> ** <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
+<img width="447" height="329" alt="image" src="https://github.com/user-attachments/assets/99cae9c8-bbf3-49e7-a4a8-98618f67c076" />
 
 ---
 
@@ -70,23 +60,19 @@ Esta opcion le permite al usuario realizar una operacion logica y guardarla en e
 
 ## Comportamiento
 
-Al seleccionar esta opcion, el programa mostrara los usuarios disponibles que se pueden seleccionar.
+Al seleccionar esta opción, el programa mostrara los usuarios disponibles que se pueden seleccionar en orden alfabetico.
 
-Se selecciona uno y el programa pide un numero, una operacion logica de las disponibles (+ - * / %) y otro numero. Una vez elegidos los parametros, se debera mostrar la operacion junto con su resultado y almacenar esa operacion en el historial del usuario seleccionado con anterioridad.
+Se selecciona uno y el programa pide un numero, una operacion logica de las disponibles (+ - * / %) y otro numero. Si un parametro no es valido, como un no numero o operador invalido, se le vuelve a pedir la entrada. Una vez elegidos los parametros, se debera mostrar la operacion junto con su resultado y almacenar esa operacion en el historial del usuario seleccionado con anterioridad.
 
 Si se excede el limite de operaciones en el historial de un usuario marcado por `CANT_HISTORIAL`, entonces se debe de eliminar la operacion mas antigua realizada por ese usuario para dar lugar a la realizada recientemente.
 
 ## Ejemplos de uso
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 1 <br> <span style="color: green">Usuarios disponibles:</span> <br> 1. Elcazador839k <br> 2. Laupatry <br> 3. Nicogamer64 <br> 4. Rexardi <br> <span style="color: yellow">>>></span> 3 <br> <span style="color: yellow">Ingrese un número:</span> 4 <br> <span style="color: yellow">Ingrese un operador lógico (+ - * / %):</span> + <br> <span style="color: yellow">Ingrese un número:</span> 2 <br> 4 + 2 = 6 <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
+<img width="443" height="498" alt="image" src="https://github.com/user-attachments/assets/f6aba7e0-5c84-4d21-b019-ea91ac894be2" />
 
 Si la seleccion es invalida (numeros fuera de rango, no numeros o operadores invalidos), se debera de mostrar su respectivo mensaje de error:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 1 <br> <span style="color: green">Usuarios disponibles:</span> <br> 1. Elcazador839k <br> 2. Laupatry <br> 3. Nicogamer64 <br> 4. Rexardi <br> <span style="color: yellow">>>></span> 0 <br> <span style="color: red">Selección invalida</span> <br> <span style="color: yellow">>>></span> |
+<img width="444" height="309" alt="image" src="https://github.com/user-attachments/assets/5bc9dd8a-23f8-4e45-a0a5-bb5026bd92cf" />
 
 ---
 
@@ -94,9 +80,7 @@ Si la seleccion es invalida (numeros fuera de rango, no numeros o operadores inv
 
 Al seleccionar esta opcion, el programa le pedira al usuario que ingrese un nombre, si el nombre no se encuentra registrado, entonces lo hace, caso contrario muestra un mensaje de error y vuelve a pedir la entrada.
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 2 <br> <span style="color: yellow">Ingrese el nombre del usuario: </span>Nicogamer64 <br> <span style="color: green">El usuario Nicogamer64 a sido creado exitosamente</span> <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 2 <br> <span style="color: yellow">Ingrese el nombre del usuario: </span>Nicogamer64 <br> <span style="color: red">Ya existe un usuario con ese nombre</span> <br> <span style="color: yellow">Ingrese el nombre del usuario: </span> |
+<img width="454" height="406" alt="image" src="https://github.com/user-attachments/assets/3d0cfa49-7b3a-4223-b80d-26487102e76a" />
 
 ---
 
@@ -104,15 +88,11 @@ Al seleccionar esta opcion, el programa le pedira al usuario que ingrese un nomb
 
 Al seleccionar esta opcion, se muestran todos los usuarios registrados en el programa junto con sus historiales registrados desde la operacion mas reciente hasta la mas antigua (menor o igual a `CANT_HISTORIAL`):
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 3 <br> Elcazador839k: ['5 + 5 = 10', '4 + 4 = 8', '3 + 3 = 6', '2 + 2 = 4', '1 + 1 = 2'] <br> Laupatry: ['6 * 7 = 42'] <br> Nicogamer64: ['9 % 2 = 1', '90 - 35 = 55', '40 / 3 = 13.333333333333334'] <br> Rexardi: [} <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
+<img width="747" height="390" alt="image" src="https://github.com/user-attachments/assets/357cdd6b-ac26-4b6b-b34f-d81d923c198f" />
 
 Si no hay usuarios se muestra `MSG_ERROR_SIN_USUARIOS`:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 3 <br> <span style="color: red">No existen usuarios registrados</span> <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
+<img width="449" height="327" alt="image" src="https://github.com/user-attachments/assets/2dc25adb-71d2-407a-8787-396c8e52b979" />
 
 ---
 
@@ -120,16 +100,11 @@ Si no hay usuarios se muestra `MSG_ERROR_SIN_USUARIOS`:
 
 Al seleccionar esta opcion, se le pide al usuario que ingrese el nombre del usuario que desea eliminar, si lo encuentra lo elimina, caso contrario muestra su respectivo mensaje de error y vuelve a pedir la entrada:
 
-
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 4 <br> <span style="color: yellow">Ingrese el nombre del usuario: </span>Elcazador839k <br> <span style="color: green">El usuario Elcazador839k a sido borrado exitosamente</span> <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 4 <br> <span style="color: yellow">Ingrese el nombre del usuario: </span>Elcazador839k <br> <span style="color: red">No existe un usuario con ese nombre</span> <br> <span style="color: yellow">Ingrese el nombre del usuario: </span> |
+<img width="482" height="409" alt="image" src="https://github.com/user-attachments/assets/ec4c519f-3603-400e-b8b5-dd5a709e77ab" />
 
 Si no hay usuarios se muestra `MSG_ERROR_SIN_USUARIOS`:
 
-| |
-| :--- |
-| **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> 3 <br> <span style="color: red">No existen usuarios registrados</span> <br> **/////////////-_-CALCULADORA 3000-_-/////////////** <br><br> <span style="color: green">1) Calcular</span> <br> <span style="color: green">2) Crear usuario</span> <br> <span style="color: green">3) Ver historial</span> <br> <span style="color: green">4) Borrar usuario</span> <br> <span style="color: green">5) Salir</span> <br> <span style="color: yellow">>>></span> |
+<img width="452" height="327" alt="image" src="https://github.com/user-attachments/assets/368d8d4b-126d-451f-b04e-ea7e051e7719" />
 
 ---
 
